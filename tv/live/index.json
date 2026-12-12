@@ -1,26 +1,21 @@
 {
- "maj": 1797064271,
- "maj_iso": "2026-12-12 09:31",
+ "maj": 1797066148,
+ "maj_iso": "2026-12-12 10:02",
  "v": 2,
  "chaines": {
   "LiveNOW from FOX": {
    "f": "livenow-from-fox.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "NHL Network": {
    "f": "nhl-network.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797067800,
     "titre": "On the Fly"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "On the Fly"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -55,27 +50,27 @@
      "d": 1797076800,
      "f": 1797078600,
      "titre": "On the Fly"
+    },
+    {
+     "d": 1797078600,
+     "f": 1797080400,
+     "titre": "On the Fly"
     }
    ],
    "next": {
     "titre": "On the Fly",
-    "d": 1797066000
+    "d": 1797067800
    }
   },
   "CNA": {
    "f": "cna.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
-    "d": 1797062520,
-    "f": 1797066000,
-    "titre": "Breakthroughs"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "Asia Now"
    },
    "prog": [
-    {
-     "d": 1797062520,
-     "f": 1797066000,
-     "titre": "Breakthroughs"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -110,20 +105,25 @@
      "d": 1797076800,
      "f": 1797078600,
      "titre": "Asia Tonight"
+    },
+    {
+     "d": 1797078600,
+     "f": 1797080400,
+     "titre": "The New Locals"
     }
    ],
    "next": {
-    "titre": "Asia Now",
-    "d": 1797066000
+    "titre": "Talking Point",
+    "d": 1797067800
    }
   },
   "RACER International": {
    "f": "racer-international.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "TalkTV": {
    "f": "talktv.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
     "d": 1797055200,
     "f": 1797069600,
@@ -144,6 +144,11 @@
      "d": 1797078600,
      "f": 1797085800,
      "titre": "GameDay Exclusive"
+    },
+    {
+     "d": 1797085800,
+     "f": 1797096600,
+     "titre": "GameDay Exclusive with Adrian Durham"
     }
    ],
    "next": {
@@ -153,11 +158,11 @@
   },
   "Now 90s00s": {
    "f": "now-90s00s.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "Hobby Maker": {
    "f": "hobby-maker.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "Nove": {
    "f": "nove.jpg",
@@ -165,47 +170,37 @@
   },
   "DMAX": {
    "f": "dmax.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "CGTN Documentary": {
    "f": "cgtn-documentary.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "TV Cultura": {
    "f": "tv-cultura.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "Imagen Televisión": {
    "f": "imagen-television.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "Quiero TV": {
    "f": "quiero-tv.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "Global News": {
    "f": "global-news.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "ABC News Australia": {
    "f": "abc-news-australia.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
-    "d": 1797062400,
-    "f": 1797064260,
-    "titre": "ABC National News"
+    "d": 1797066000,
+    "f": 1797067740,
+    "titre": "ABC News Tonight"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797064260,
-     "titre": "ABC National News"
-    },
-    {
-     "d": 1797064260,
-     "f": 1797066000,
-     "titre": "Back Roads"
-    },
     {
      "d": 1797066000,
      "f": 1797067740,
@@ -235,16 +230,26 @@
      "d": 1797075120,
      "f": 1797076800,
      "titre": "If You're Listening"
+    },
+    {
+     "d": 1797076800,
+     "f": 1797078600,
+     "titre": "ABC Late News"
+    },
+    {
+     "d": 1797078600,
+     "f": 1797080400,
+     "titre": "The Breakfast Couch"
     }
    ],
    "next": {
-    "titre": "Back Roads",
-    "d": 1797064260
+    "titre": "Kitchen Cabinet",
+    "d": 1797067740
    }
   },
   "Al Jazeera Arabic": {
    "f": "al-jazeera-arabic.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
     "d": 1797062400,
     "f": 1797069600,
@@ -285,6 +290,11 @@
      "d": 1797084300,
      "f": 1797087600,
      "titre": "Networks"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797091200,
+     "titre": "News Bulletin"
     }
    ],
    "next": {
@@ -294,18 +304,13 @@
   },
   "MBC 1": {
    "f": "mbc-1.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
-    "titre": "From..To"
+    "d": 1797066000,
+    "f": 1797069000,
+    "titre": "Meeting From Zero"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "From..To"
-    },
     {
      "d": 1797066000,
      "f": 1797069000,
@@ -325,27 +330,27 @@
      "d": 1797080400,
      "f": 1797086700,
      "titre": "Another Chance"
+    },
+    {
+     "d": 1797086700,
+     "f": 1797090300,
+     "titre": "Comedy Contest"
     }
    ],
    "next": {
-    "titre": "Meeting From Zero",
-    "d": 1797066000
+    "titre": "Million Dollar Land",
+    "d": 1797069000
    }
   },
   "TV Puls": {
    "f": "tv-puls.jpg",
-   "t": 1797064271,
+   "t": 1797066148,
    "now": {
-    "d": 1797063900,
-    "f": 1797066000,
-    "titre": "Wojciech Cejrowski. Boso - Karaiby"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "Lombard. Życie pod zastaw 7"
    },
    "prog": [
-    {
-     "d": 1797063900,
-     "f": 1797066000,
-     "titre": "Wojciech Cejrowski. Boso - Karaiby"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -375,35 +380,34 @@
      "d": 1797084000,
      "f": 1797087600,
      "titre": "Lombard. Życie pod zastaw 19"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797091200,
+     "titre": "Lombard. Życie pod zastaw 19"
     }
    ],
    "next": {
     "titre": "Lombard. Życie pod zastaw 7",
-    "d": 1797066000
+    "d": 1797069600
    }
   },
   "NewsWorld": {
    "f": "newsworld.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "W24": {
    "f": "w24.jpg",
-   "t": 1797064271
+   "t": 1797066148
   },
   "NBC News NOW": {
    "now": {
-    "d": 1797058800,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797069600,
     "titre": "Dateline NBC",
     "img": "p/68efa03c9cbf.jpg"
    },
    "prog": [
-    {
-     "d": 1797058800,
-     "f": 1797066000,
-     "titre": "Dateline NBC",
-     "img": "p/68efa03c9cbf.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -425,23 +429,17 @@
    ],
    "next": {
     "titre": "Dateline NBC",
-    "d": 1797066000
+    "d": 1797069600
    }
   },
   "CBS News 24/7": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "CBS Evening News",
-    "img": "p/3707f9c60889.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "The Daily Report",
+    "img": "p/88dde23c3601.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "CBS Evening News",
-     "img": "p/3707f9c60889.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -480,8 +478,8 @@
     }
    ],
    "next": {
-    "titre": "The Daily Report",
-    "d": 1797066000
+    "titre": "CBS Evening News",
+    "d": 1797069600
    }
   },
   "SNL Vault": {
@@ -533,6 +531,12 @@
      "f": 1797087180,
      "titre": "Saturday Night Live",
      "img": "p/095f71ff8f88.jpg"
+    },
+    {
+     "d": 1797087180,
+     "f": 1797090600,
+     "titre": "Saturday Night Live",
+     "img": "p/095f71ff8f88.jpg"
     }
    ],
    "next": {
@@ -542,18 +546,12 @@
   },
   "NBC Comedy Vault": {
    "now": {
-    "d": 1797064080,
-    "f": 1797065520,
+    "d": 1797065520,
+    "f": 1797066900,
     "titre": "Will & Grace",
     "img": "p/7d4b241b5400.jpg"
    },
    "prog": [
-    {
-     "d": 1797064080,
-     "f": 1797065520,
-     "titre": "Will & Grace",
-     "img": "p/7d4b241b5400.jpg"
-    },
     {
      "d": 1797065520,
      "f": 1797066900,
@@ -595,27 +593,27 @@
      "f": 1797075420,
      "titre": "Will & Grace",
      "img": "p/7d4b241b5400.jpg"
+    },
+    {
+     "d": 1797075420,
+     "f": 1797076800,
+     "titre": "Will & Grace",
+     "img": "p/7d4b241b5400.jpg"
     }
    ],
    "next": {
     "titre": "Will & Grace",
-    "d": 1797065520
+    "d": 1797066900
    }
   },
   "Red Bull TV": {
    "now": {
-    "d": 1797063327,
-    "f": 1797064934,
-    "titre": "Padel Life",
-    "img": "p/af662b30e79f.jpg"
+    "d": 1797064934,
+    "f": 1797066751,
+    "titre": "Premier Padel 2026 Milano P1 – Highlights",
+    "img": "p/c5647bbf5e96.jpg"
    },
    "prog": [
-    {
-     "d": 1797063327,
-     "f": 1797064934,
-     "titre": "Padel Life",
-     "img": "p/af662b30e79f.jpg"
-    },
     {
      "d": 1797064934,
      "f": 1797066751,
@@ -657,27 +655,27 @@
      "f": 1797083561,
      "titre": "Top 100 Craziest Drift Masters Moments",
      "img": "p/d307c6a37f30.jpg"
+    },
+    {
+     "d": 1797083561,
+     "f": 1797084944,
+     "titre": "Max Verstappen vs 100 Amateur Kart Racers",
+     "img": "p/06e61bdfde8c.jpg"
     }
    ],
    "next": {
-    "titre": "Premier Padel 2026 Milano P1 – Highlights",
-    "d": 1797064934
+    "titre": "Premier Padel 2026 Gijón P2 – Highlights",
+    "d": 1797066751
    }
   },
   "PBS Kids": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Arthur",
-    "img": "p/cfffde1b34a9.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "Nature Cat",
+    "img": "p/9f5b449fe5f5.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Arthur",
-     "img": "p/cfffde1b34a9.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -719,27 +717,27 @@
      "f": 1797080400,
      "titre": "Peg + Cat",
      "img": "p/93e46cfbdd5d.jpg"
+    },
+    {
+     "d": 1797080400,
+     "f": 1797082200,
+     "titre": "Sesame Street",
+     "img": "p/50926b359ada.jpg"
     }
    ],
    "next": {
-    "titre": "Nature Cat",
-    "d": 1797066000
+    "titre": "Wild Kratts",
+    "d": 1797067800
    }
   },
   "Fox Weather": {
    "now": {
-    "d": 1797058800,
-    "f": 1797066000,
-    "titre": "Winter Storm HQ: Super El Nino Takeover",
-    "img": "p/220b341a6b81.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "Park'd Places: Glacier National Park",
+    "img": "p/c17eb4a072de.jpg"
    },
    "prog": [
-    {
-     "d": 1797058800,
-     "f": 1797066000,
-     "titre": "Winter Storm HQ: Super El Nino Takeover",
-     "img": "p/220b341a6b81.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -760,24 +758,18 @@
     }
    ],
    "next": {
-    "titre": "Park'd Places: Glacier National Park",
-    "d": 1797066000
+    "titre": "Fox Weather Ski House: Win Your Winter",
+    "d": 1797069600
    }
   },
   "Dateline 24/7": {
    "now": {
-    "d": 1797062220,
-    "f": 1797065040,
+    "d": 1797065040,
+    "f": 1797070800,
     "titre": "Dateline NBC",
     "img": "p/68efa03c9cbf.jpg"
    },
    "prog": [
-    {
-     "d": 1797062220,
-     "f": 1797065040,
-     "titre": "Dateline NBC",
-     "img": "p/68efa03c9cbf.jpg"
-    },
     {
      "d": 1797065040,
      "f": 1797070800,
@@ -799,23 +791,17 @@
    ],
    "next": {
     "titre": "Dateline NBC",
-    "d": 1797065040
+    "d": 1797070800
    }
   },
   "Comet": {
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
-    "titre": "Xena: Warrior Princess",
-    "img": "p/a80b98418b31.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "Paid Programming",
+    "img": "p/0ac5e1e91edf.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "Xena: Warrior Princess",
-     "img": "p/a80b98418b31.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -857,27 +843,27 @@
      "f": 1797084000,
      "titre": "Paid Programming",
      "img": "p/0ac5e1e91edf.jpg"
+    },
+    {
+     "d": 1797084000,
+     "f": 1797085800,
+     "titre": "Paid Programming",
+     "img": "p/0ac5e1e91edf.jpg"
     }
    ],
    "next": {
-    "titre": "Paid Programming",
-    "d": 1797066000
+    "titre": "The Aging Brain",
+    "d": 1797067800
    }
   },
   "Newsmax": {
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
-    "titre": "David Harris Jr. The Pulse",
-    "img": "p/73c295380d4a.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "Ed Henry The Big Take",
+    "img": "p/375c3b83ace7.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "David Harris Jr. The Pulse",
-     "img": "p/73c295380d4a.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -922,24 +908,18 @@
     }
    ],
    "next": {
-    "titre": "Ed Henry The Big Take",
-    "d": 1797066000
+    "titre": "Caught on Bodycam",
+    "d": 1797069600
    }
   },
   "American Crime Channel": {
    "now": {
-    "d": 1797062390,
-    "f": 1797065011,
-    "titre": "Accomplice to Murder With Vinnie Politan",
-    "img": "p/e542a6bf29d1.jpg"
+    "d": 1797066000,
+    "f": 1797071452,
+    "titre": "I Got a Monster: America's Most Corrupt Police Squad",
+    "img": "p/e6db66eab925.jpg"
    },
    "prog": [
-    {
-     "d": 1797062390,
-     "f": 1797065011,
-     "titre": "Accomplice to Murder With Vinnie Politan",
-     "img": "p/e542a6bf29d1.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797071452,
@@ -981,27 +961,27 @@
      "f": 1797086642,
      "titre": "OJ25",
      "img": "p/a8f2c00b6ea5.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797090247,
+     "titre": "Judgment With Ashleigh Banfield",
+     "img": "p/05c5d39d1d0f.jpg"
     }
    ],
    "next": {
-    "titre": "I Got a Monster: America's Most Corrupt Police Squad",
-    "d": 1797066000
+    "titre": "72 Hours: True Crime",
+    "d": 1797072300
    }
   },
   "BBC News": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "The Media Show",
-    "img": "p/89b0a3b59101.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "BBC News",
+    "img": "p/7f45bbf3801d.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "The Media Show",
-     "img": "p/89b0a3b59101.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -1043,27 +1023,27 @@
      "f": 1797080400,
      "titre": "BBC News",
      "img": "p/04177988c5cc.jpg"
+    },
+    {
+     "d": 1797080400,
+     "f": 1797082200,
+     "titre": "BBC News",
+     "img": "p/ce31ff3c31ba.jpg"
     }
    ],
    "next": {
     "titre": "BBC News",
-    "d": 1797066000
+    "d": 1797069600
    }
   },
   "Bloomberg TV": {
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
-    "titre": "Bloomberg Wall Street Week",
-    "img": "p/105d9b1c1c48.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "Business Matters",
+    "img": "p/b04508a0df90.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "Bloomberg Wall Street Week",
-     "img": "p/105d9b1c1c48.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -1099,27 +1079,27 @@
      "f": 1797087600,
      "titre": "Bloomberg This Weekend",
      "img": "p/87e872d84613.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797091200,
+     "titre": "Bloomberg Wall Street Week",
+     "img": "p/2b287872d4f7.jpg"
     }
    ],
    "next": {
-    "titre": "Business Matters",
-    "d": 1797066000
+    "titre": "Extraordinary Life Stories",
+    "d": 1797067800
    }
   },
   "France 24 English": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797066900,
     "titre": "News",
-    "img": "p/6f2b26620f8a.jpg"
+    "img": "p/9f1650eb87b6.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "News",
-     "img": "p/6f2b26620f8a.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066900,
@@ -1161,27 +1141,27 @@
      "f": 1797071400,
      "titre": "Revisited",
      "img": "p/06a705aa77ec.jpg"
+    },
+    {
+     "d": 1797071400,
+     "f": 1797072000,
+     "titre": "News",
+     "img": "p/e4d572de86e4.jpg"
     }
    ],
    "next": {
-    "titre": "News",
-    "d": 1797066000
+    "titre": "Access Asia",
+    "d": 1797066900
    }
   },
   "DW English": {
    "now": {
-    "d": 1797062580,
-    "f": 1797066000,
-    "titre": "DocFilm",
-    "img": "p/c33fe223682d.jpg"
+    "d": 1797066000,
+    "f": 1797066120,
+    "titre": "DW News",
+    "img": "p/5179439ab1ab.jpg"
    },
    "prog": [
-    {
-     "d": 1797062580,
-     "f": 1797066000,
-     "titre": "DocFilm",
-     "img": "p/c33fe223682d.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066120,
@@ -1223,39 +1203,27 @@
      "f": 1797071400,
      "titre": "Shift",
      "img": "p/2956e3e5e1de.jpg"
+    },
+    {
+     "d": 1797071400,
+     "f": 1797073200,
+     "titre": "Focus on Europe",
+     "img": "p/e28c94e47f3e.jpg"
     }
    ],
    "next": {
-    "titre": "DW News",
-    "d": 1797066000
+    "titre": "DW News Focus",
+    "d": 1797066120
    }
   },
   "Euronews English": {
    "now": {
-    "d": 1797064200,
-    "f": 1797064500,
+    "d": 1797066000,
+    "f": 1797066720,
     "titre": "5 Minutes",
-    "img": "p/61f911eb4bf5.jpg"
+    "img": "p/58bb7de02a90.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797064500,
-     "titre": "5 Minutes",
-     "img": "p/61f911eb4bf5.jpg"
-    },
-    {
-     "d": 1797064500,
-     "f": 1797065220,
-     "titre": "News",
-     "img": "p/d28e6e6fcd2d.jpg"
-    },
-    {
-     "d": 1797065220,
-     "f": 1797066000,
-     "titre": "Made in europe",
-     "img": "p/126b244c464b.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066720,
@@ -1285,27 +1253,39 @@
      "f": 1797070140,
      "titre": "5 Minutes",
      "img": "p/5ab21de09a8c.jpg"
+    },
+    {
+     "d": 1797070140,
+     "f": 1797071400,
+     "titre": "News",
+     "img": "p/17a855450111.jpg"
+    },
+    {
+     "d": 1797071400,
+     "f": 1797071700,
+     "titre": "5 Minutes",
+     "img": "p/27fcf5859348.jpg"
+    },
+    {
+     "d": 1797071700,
+     "f": 1797072420,
+     "titre": "News",
+     "img": "p/e9ca6df70887.jpg"
     }
    ],
    "next": {
-    "titre": "News",
-    "d": 1797064500
+    "titre": "The Ring",
+    "d": 1797066720
    }
   },
   "Al Jazeera English": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Counting the Cost",
-    "img": "p/95925a33b07d.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "News Live",
+    "img": "p/dd6afdd148da.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Counting the Cost",
-     "img": "p/95925a33b07d.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -1346,27 +1326,27 @@
      "f": 1797084000,
      "titre": "Newshour",
      "img": "p/9a81418ad0da.jpg"
+    },
+    {
+     "d": 1797084000,
+     "f": 1797085800,
+     "titre": "News Live",
+     "img": "p/dd6afdd148da.jpg"
     }
    ],
    "next": {
-    "titre": "News Live",
-    "d": 1797066000
+    "titre": "UpFront",
+    "d": 1797067800
    }
   },
   "TRT World": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Bigger Than Five",
-    "img": "p/94661dfdc456.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "The Newsmakers",
+    "img": "p/b22578ed6329.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Bigger Than Five",
-     "img": "p/94661dfdc456.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -1408,27 +1388,27 @@
      "f": 1797076800,
      "titre": "The Longest Day",
      "img": "p/cf12bc1d81c4.jpg"
+    },
+    {
+     "d": 1797076800,
+     "f": 1797078600,
+     "titre": "News",
+     "img": "p/bea153004d1c.jpg"
     }
    ],
    "next": {
-    "titre": "The Newsmakers",
-    "d": 1797066000
+    "titre": "Just 2 Degrees",
+    "d": 1797067800
    }
   },
   "CGTN": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Biz Talk",
-    "img": "p/68b6bf6c63ef.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "The World Today",
+    "img": "p/8905a7adb662.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Biz Talk",
-     "img": "p/68b6bf6c63ef.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -1470,33 +1450,27 @@
      "f": 1797077700,
      "titre": "The World Today",
      "img": "p/8905a7adb662.jpg"
+    },
+    {
+     "d": 1797077700,
+     "f": 1797080400,
+     "titre": "China 24",
+     "img": "p/4032d33d34aa.jpg"
     }
    ],
    "next": {
-    "titre": "The World Today",
-    "d": 1797066000
+    "titre": "The Inheritors",
+    "d": 1797067800
    }
   },
   "NHK World-Japan": {
    "now": {
-    "d": 1797063000,
-    "f": 1797064800,
-    "titre": "Samurai Wisdom",
-    "img": "p/f15d78b70a55.jpg"
+    "d": 1797066000,
+    "f": 1797066600,
+    "titre": "NHK Newsline",
+    "img": "p/febc20d53c6a.jpg"
    },
    "prog": [
-    {
-     "d": 1797063000,
-     "f": 1797064800,
-     "titre": "Samurai Wisdom",
-     "img": "p/f15d78b70a55.jpg"
-    },
-    {
-     "d": 1797064800,
-     "f": 1797066000,
-     "titre": "Time-Lapse Journey",
-     "img": "p/15001ab5773b.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066600,
@@ -1532,27 +1506,33 @@
      "f": 1797073200,
      "titre": "Cycle Around Taiwan",
      "img": "p/d35aef012940.jpg"
+    },
+    {
+     "d": 1797073200,
+     "f": 1797073800,
+     "titre": "NHK Newsline",
+     "img": "p/99c41dd23382.jpg"
+    },
+    {
+     "d": 1797073800,
+     "f": 1797074700,
+     "titre": "Bosai: Science That Can Save Your Life",
+     "img": "p/93bd9765d947.jpg"
     }
    ],
    "next": {
-    "titre": "Time-Lapse Journey",
-    "d": 1797064800
+    "titre": "Design X Stories",
+    "d": 1797066600
    }
   },
   "France 24 Français": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "A la une : le journal",
-    "img": "p/191f5c786c89.jpg"
+    "d": 1797066000,
+    "f": 1797066900,
+    "titre": "Paris direct : le journal",
+    "img": "p/16940d77066a.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "A la une : le journal",
-     "img": "p/191f5c786c89.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066900,
@@ -1594,11 +1574,17 @@
      "f": 1797071400,
      "titre": "Ici l'Europe : on vous écoute",
      "img": "p/e51ff8131571.jpg"
+    },
+    {
+     "d": 1797071400,
+     "f": 1797072000,
+     "titre": "Paris direct : le journal",
+     "img": "p/16940d77066a.jpg"
     }
    ],
    "next": {
-    "titre": "Paris direct : le journal",
-    "d": 1797066000
+    "titre": "A l'affiche",
+    "d": 1797066900
    }
   },
   "TV5Monde Info": {
@@ -1753,18 +1739,12 @@
   },
   "Doctor Who Classic": {
    "now": {
-    "d": 1797063480,
-    "f": 1797065160,
+    "d": 1797065160,
+    "f": 1797066840,
     "titre": "Classic Doctor Who",
     "img": "p/86b702371148.jpg"
    },
    "prog": [
-    {
-     "d": 1797063480,
-     "f": 1797065160,
-     "titre": "Classic Doctor Who",
-     "img": "p/86b702371148.jpg"
-    },
     {
      "d": 1797065160,
      "f": 1797066840,
@@ -1806,11 +1786,17 @@
      "f": 1797076980,
      "titre": "Classic Doctor Who",
      "img": "p/86b702371148.jpg"
+    },
+    {
+     "d": 1797076980,
+     "f": 1797078780,
+     "titre": "Classic Doctor Who",
+     "img": "p/86b702371148.jpg"
     }
    ],
    "next": {
     "titre": "Classic Doctor Who",
-    "d": 1797065160
+    "d": 1797066840
    }
   },
   "GB News": {
@@ -1838,6 +1824,12 @@
      "f": 1797087600,
      "titre": "The Weekend",
      "img": "p/395051a79023.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797098400,
+     "titre": "Nana Akua",
+     "img": "p/3c4f939f571d.jpg"
     }
    ],
    "next": {
@@ -1847,18 +1839,12 @@
   },
   "Das Erste": {
    "now": {
-    "d": 1797063900,
-    "f": 1797065400,
+    "d": 1797065400,
+    "f": 1797068100,
     "titre": "Ski alpin: Weltcup",
     "img": "p/626708ded7bd.jpg"
    },
    "prog": [
-    {
-     "d": 1797063900,
-     "f": 1797065400,
-     "titre": "Ski alpin: Weltcup",
-     "img": "p/626708ded7bd.jpg"
-    },
     {
      "d": 1797065400,
      "f": 1797068100,
@@ -1900,11 +1886,17 @@
      "f": 1797082200,
      "titre": "Skispringen: Weltcup",
      "img": "p/24d5ce90b596.jpg"
+    },
+    {
+     "d": 1797082200,
+     "f": 1797082800,
+     "titre": "Nordische Kombination: Weltcup",
+     "img": "p/69a6458bc6da.jpg"
     }
    ],
    "next": {
-    "titre": "Ski alpin: Weltcup",
-    "d": 1797065400
+    "titre": "Nordische Kombination: Weltcup",
+    "d": 1797068100
    }
   },
   "tagesschau24": {
@@ -1971,18 +1963,12 @@
   },
   "Arte (Deutsch)": {
    "now": {
-    "d": 1797062400,
-    "f": 1797065700,
-    "titre": "Sibirien: Die Eisschneider von Jakutsk",
-    "img": "p/40ac59e71cf1.jpg"
+    "d": 1797065700,
+    "f": 1797069000,
+    "titre": "360° Reportage",
+    "img": "p/e47e81d4c596.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797065700,
-     "titre": "Sibirien: Die Eisschneider von Jakutsk",
-     "img": "p/40ac59e71cf1.jpg"
-    },
     {
      "d": 1797065700,
      "f": 1797069000,
@@ -2024,11 +2010,17 @@
      "f": 1797087000,
      "titre": "Leonardo da Vinci",
      "img": "p/58a85119ddae.jpg"
+    },
+    {
+     "d": 1797087000,
+     "f": 1797092100,
+     "titre": "Leonardo da Vinci",
+     "img": "p/0404f5514282.jpg"
     }
    ],
    "next": {
-    "titre": "360° Reportage",
-    "d": 1797065700
+    "titre": "Zu Tisch",
+    "d": 1797069000
    }
   },
   "La 1": {
@@ -2049,18 +2041,12 @@
   },
   "Canal 24 Horas": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797067800,
     "titre": "Noticias 24h",
     "img": "p/43de0ecc6709.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Noticias 24h",
-     "img": "p/43de0ecc6709.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -2102,27 +2088,27 @@
      "f": 1797078600,
      "titre": "Noticias 24h",
      "img": "p/43de0ecc6709.jpg"
+    },
+    {
+     "d": 1797078600,
+     "f": 1797080400,
+     "titre": "Noticias 24h",
+     "img": "p/43de0ecc6709.jpg"
     }
    ],
    "next": {
     "titre": "Noticias 24h",
-    "d": 1797066000
+    "d": 1797067800
    }
   },
   "TVE Internacional": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Audiencia Abierta",
-    "img": "p/b782fbf6775b.jpg"
+    "d": 1797066000,
+    "f": 1797077100,
+    "titre": "Viaje al centro de la tele",
+    "img": "p/8fe404df2c19.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Audiencia Abierta",
-     "img": "p/b782fbf6775b.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797077100,
@@ -2140,27 +2126,39 @@
      "f": 1797086700,
      "titre": "Telediario 1",
      "img": "p/aa393039f3f2.jpg"
+    },
+    {
+     "d": 1797086700,
+     "f": 1797087000,
+     "titre": "Deportes 1",
+     "img": "p/36bc89e6f1d5.jpg"
+    },
+    {
+     "d": 1797087000,
+     "f": 1797087300,
+     "titre": "La suerte en tus manos",
+     "img": "p/824e12443bde.jpg"
+    },
+    {
+     "d": 1797087300,
+     "f": 1797090000,
+     "titre": "Saber y ganar - Fin de semana",
+     "img": "p/745b382163d1.jpg"
     }
    ],
    "next": {
-    "titre": "Viaje al centro de la tele",
-    "d": 1797066000
+    "titre": "D corazón",
+    "d": 1797077100
    }
   },
   "DW Español": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Economía",
-    "img": "p/8374c782d171.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "En forma",
+    "img": "p/361fa0ea2fc9.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Economía",
-     "img": "p/8374c782d171.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -2202,11 +2200,17 @@
      "f": 1797076800,
      "titre": "Economía",
      "img": "p/8374c782d171.jpg"
+    },
+    {
+     "d": 1797076800,
+     "f": 1797078600,
+     "titre": "RPM",
+     "img": "p/2841d4435f1d.jpg"
     }
    ],
    "next": {
-    "titre": "En forma",
-    "d": 1797066000
+    "titre": "Enfoque Europa",
+    "d": 1797067800
    }
   },
   "TV2000": {
@@ -2330,18 +2334,12 @@
   },
   "SIC": {
    "now": {
-    "d": 1797058800,
-    "f": 1797066000,
-    "titre": "Edição da Manhã",
-    "img": "p/94cccecdb8e2.jpg"
+    "d": 1797066000,
+    "f": 1797075000,
+    "titre": "Alô Portugal",
+    "img": "p/4a89c457db7f.jpg"
    },
    "prog": [
-    {
-     "d": 1797058800,
-     "f": 1797066000,
-     "titre": "Edição da Manhã",
-     "img": "p/94cccecdb8e2.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797075000,
@@ -2371,33 +2369,27 @@
      "f": 1797087600,
      "titre": "Alta Definição",
      "img": "p/6d3e0a076916.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797105600,
+     "titre": "Talentos Em Grande",
+     "img": "p/fd92ac25e6e8.jpg"
     }
    ],
    "next": {
-    "titre": "Alô Portugal",
-    "d": 1797066000
+    "titre": "E-Especial",
+    "d": 1797075000
    }
   },
   "Arirang TV": {
    "now": {
-    "d": 1797064200,
-    "f": 1797065100,
-    "titre": "K-Culture Minutes: K-Market",
-    "img": "p/6ef673703eda.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "Weekly News Highlights",
+    "img": "p/1812bbda5e36.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797065100,
-     "titre": "K-Culture Minutes: K-Market",
-     "img": "p/6ef673703eda.jpg"
-    },
-    {
-     "d": 1797065100,
-     "f": 1797066000,
-     "titre": "K-Culture Minutes: K-Stage",
-     "img": "p/3764fee9f32d.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -2432,27 +2424,33 @@
      "f": 1797078600,
      "titre": "Moo No Plan",
      "img": "p/8e7124fc376f.jpg"
+    },
+    {
+     "d": 1797078600,
+     "f": 1797080400,
+     "titre": "Pocket Soundtrack",
+     "img": "p/71ce9f3c4618.jpg"
+    },
+    {
+     "d": 1797080400,
+     "f": 1797084000,
+     "titre": "Arirang Special",
+     "img": "p/d789fcc1b8b9.jpg"
     }
    ],
    "next": {
-    "titre": "K-Culture Minutes: K-Stage",
-    "d": 1797065100
+    "titre": "Simply K-Pop 2026",
+    "d": 1797067800
    }
   },
   "Aaj Tak": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797067800,
     "titre": "News",
     "img": "p/1f7d026ba45d.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "News",
-     "img": "p/1f7d026ba45d.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -2494,27 +2492,27 @@
      "f": 1797076800,
      "titre": "Dangal",
      "img": "p/f28b05de16d1.jpg"
+    },
+    {
+     "d": 1797076800,
+     "f": 1797078600,
+     "titre": "Dangal",
+     "img": "p/f28b05de16d1.jpg"
     }
    ],
    "next": {
     "titre": "News",
-    "d": 1797066000
+    "d": 1797067800
    }
   },
   "CNBC-TV18": {
    "now": {
-    "d": 1797064200,
-    "f": 1797066000,
-    "titre": "Kiska Brand Bajega: Home Edition",
-    "img": "p/095a00bcb5f2.jpg"
+    "d": 1797066000,
+    "f": 1797067800,
+    "titre": "The Media Dialogues",
+    "img": "p/15812be35a9c.jpg"
    },
    "prog": [
-    {
-     "d": 1797064200,
-     "f": 1797066000,
-     "titre": "Kiska Brand Bajega: Home Edition",
-     "img": "p/095a00bcb5f2.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797067800,
@@ -2559,8 +2557,8 @@
     }
    ],
    "next": {
-    "titre": "The Media Dialogues",
-    "d": 1797066000
+    "titre": "CNBC-TV18 Focus",
+    "d": 1797067800
    }
   },
   "Record News": {
@@ -2612,6 +2610,12 @@
      "f": 1797085800,
      "titre": "Cosme Rímoli",
      "img": "p/8cd7a9e5f3f1.jpg"
+    },
+    {
+     "d": 1797085800,
+     "f": 1797093000,
+     "titre": "Fala Brasil - Edição de Sábado",
+     "img": "p/214704b7f49f.jpg"
     }
    ],
    "next": {
@@ -2621,18 +2625,12 @@
   },
   "Canal Once": {
    "now": {
-    "d": 1797062520,
-    "f": 1797066000,
-    "titre": "El tímpano",
-    "img": "p/3b728c56f577.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "Paramédicos",
+    "img": "p/618dd41e8996.jpg"
    },
    "prog": [
-    {
-     "d": 1797062520,
-     "f": 1797066000,
-     "titre": "El tímpano",
-     "img": "p/3b728c56f577.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -2674,27 +2672,27 @@
      "f": 1797087600,
      "titre": "Aprender a envejecer",
      "img": "p/a8de9d2fcd1b.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797089400,
+     "titre": "Huelum",
+     "img": "p/2477631ca355.jpg"
     }
    ],
    "next": {
-    "titre": "Paramédicos",
-    "d": 1797066000
+    "titre": "D Todo",
+    "d": 1797069600
    }
   },
   "Al Arabiya": {
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
+    "d": 1797066000,
+    "f": 1797066300,
     "titre": "Al Arabiya News",
     "img": "p/09827c47a2d5.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "Al Arabiya News",
-     "img": "p/09827c47a2d5.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797066300,
@@ -2736,27 +2734,27 @@
      "f": 1797084000,
      "titre": "Al Arabiya News",
      "img": "p/09827c47a2d5.jpg"
+    },
+    {
+     "d": 1797084000,
+     "f": 1797087600,
+     "titre": "Al Arabiya News",
+     "img": "p/09827c47a2d5.jpg"
     }
    ],
    "next": {
-    "titre": "Al Arabiya News",
-    "d": 1797066000
+    "titre": "Mahal Niqash",
+    "d": 1797066300
    }
   },
   "TRT 1": {
    "now": {
-    "d": 1797058800,
-    "f": 1797064500,
-    "titre": "Hayallerinin Peşinde",
-    "img": "p/3e2bfea4a42e.jpg"
+    "d": 1797064500,
+    "f": 1797076200,
+    "titre": "Evlilik Güzeldir",
+    "img": "p/658a12c7549d.jpg"
    },
    "prog": [
-    {
-     "d": 1797058800,
-     "f": 1797064500,
-     "titre": "Hayallerinin Peşinde",
-     "img": "p/3e2bfea4a42e.jpg"
-    },
     {
      "d": 1797064500,
      "f": 1797076200,
@@ -2768,27 +2766,27 @@
      "f": 1797087000,
      "titre": "Teşkilat",
      "img": "p/a43ed1358d22.jpg"
+    },
+    {
+     "d": 1797087000,
+     "f": 1797091200,
+     "titre": "Turgay Başyayla ile Lezzetli Tavsiye",
+     "img": "p/98b5f2cef5cd.jpg"
     }
    ],
    "next": {
-    "titre": "Evlilik Güzeldir",
-    "d": 1797064500
+    "titre": "Teşkilat",
+    "d": 1797076200
    }
   },
   "TRT Haber": {
    "now": {
-    "d": 1797062400,
-    "f": 1797066000,
-    "titre": "Haber 11",
-    "img": "p/3d81b009d6b5.jpg"
+    "d": 1797066000,
+    "f": 1797069600,
+    "titre": "Haber 12",
+    "img": "p/8ce6faf877fd.jpg"
    },
    "prog": [
-    {
-     "d": 1797062400,
-     "f": 1797066000,
-     "titre": "Haber 11",
-     "img": "p/3d81b009d6b5.jpg"
-    },
     {
      "d": 1797066000,
      "f": 1797069600,
@@ -2830,11 +2828,17 @@
      "f": 1797087600,
      "titre": "Haber 17",
      "img": "p/941b6295bc49.jpg"
+    },
+    {
+     "d": 1797087600,
+     "f": 1797091200,
+     "titre": "Haber 18",
+     "img": "p/d2d62688b788.jpg"
     }
    ],
    "next": {
-    "titre": "Haber 12",
-    "d": 1797066000
+    "titre": "Haber 13",
+    "d": 1797069600
    }
   }
  }
